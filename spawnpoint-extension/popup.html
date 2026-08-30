@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpawnPoint</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <main class="app">
+        <header>
+            <strong>SpawnPoint</strong>
+            <span>Job Capture</span>
+        </header>
+
+        <section id="connectionSection">
+            <h2>Connect SpawnPoint</h2>
+
+            <p>
+                Paste your SpawnPoint JWT once. It will be stored locally in the extension.
+            </p>
+
+            <input id="tokenInput" type="password" placeholder="Paste JWT token">
+
+            <button id="saveTokenButton">
+                Connect
+            </button>
+        </section>
+
+        <section id="captureSection" hidden>
+            <div id="jobPreview">
+                <p class="muted">Reading current page...</p>
+            </div>
+
+            <button id="captureButton">
+                Add to Job Tracker
+            </button>
+
+            <button id="disconnectButton" class="secondary">
+                Disconnect
+            </button>
+        </section>
+
+        <div id="message"></div>
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,35 @@
+{
+    "manifest_version": 3,
+    "name": "SpawnPoint Job Tracker",
+    "version": "1.0.0",
+    "description": "Capture job listings and send them directly to SpawnPoint Job Tracker.",
+    "permissions": [
+        "activeTab",
+        "storage"
+    ],
+    "host_permissions": [
+        "http://localhost:5000/*",
+        "https://*.linkedin.com/*",
+        "https://*.indeed.com/*",
+        "https://*.naukri.com/*",
+        "https://*.glassdoor.com/*",
+        "https://*.internshala.com/*"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://*.linkedin.com/*",
+                "https://*.indeed.com/*",
+                "https://*.naukri.com/*",
+                "https://*.glassdoor.com/*",
+                "https://*.internshala.com/*"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ]
+}
